@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Cart | Order Online Fast Food</title>
+<link rel="stylesheet" href="../Styles/cart.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+ 
+<body>
+ 
+  <div class="hero-banner">
+<header class="site-header">
+<div class="logo">
+<span class="logo-main">Step</span>
+<span class="logo-sub">Ordering</span>
+</div>
+<nav class="nav-links">
+<a href="../index.html" class="nav-home">Home</a>
+<a href="./cart.html" class="nav-cart">
+          Cart <i class="fa-solid fa-motorcycle"></i>
+</a>
+<button id="logout" class="nav-logout">
+<i class="fa-solid fa-right-from-bracket"></i> Logout
+</button>
+</nav>
+</header>
+<div class="hero-text">
+<h1>My Cart</h1>
+</div>
+</div>
+ 
+  <div class="breadcrumb-bar">
+<a href="../index.html">Home</a>
+<span class="breadcrumb-sep">/</span>
+<span class="breadcrumb-current">Cart</span>
+</div>
+ 
+  <div class="cart-page">
+<h2 class="cart-heading">Cart</h2>
+ 
+    <div class="cart-table-header">
+<span class="col-product">Product</span>
+<span class="col-qty">Qty</span>
+<span class="col-price">Price</span>
+<span class="col-total">Total</span>
+</div>
+ 
+    <div id="cartContainer"></div>
+ 
+    <div class="cart-summary">
+<span>Total : </span><span id="totalPrice" class="total-amount">$0</span>
+</div>
+ 
+    <div class="cart-actions">
+<button class="proceed-btn">PROCEED TO CHECKOUT</button>
+</div>
+</div>
+ 
+  <script src="../Scripts/cart.js"></script>
+</body>
+</html>

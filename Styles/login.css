@@ -1,0 +1,166 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+ 
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+ 
+    .site-header {
+      display: flex;
+      align-items: center;
+      padding: 18px 60px;
+      background: #111;
+    }
+ 
+    .logo { display: flex; flex-direction: column; line-height: 1.1; text-decoration: none; }
+    .logo-main { font-size: 2rem; font-weight: 700; color: #fff; font-style: italic; }
+    .logo-sub  { font-size: 0.9rem; font-weight: 300; color: #fff; font-style: italic; padding-left: 30px; }
+ 
+    .hero-banner {
+      width: 100%;
+      height: 200px;
+      background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url('../images/inner_banner.jpg') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+ 
+    .hero-banner h1 { color: #fff; font-size: 2rem; font-weight: 700; letter-spacing: 0.5px; }
+ 
+    .breadcrumb-bar {
+      background: #cc0000;
+      padding: 14px 60px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.95rem;
+    }
+ 
+    .breadcrumb-bar a    { color: #fff; text-decoration: none; font-weight: 500; }
+    .breadcrumb-bar a:hover { text-decoration: underline; }
+    .breadcrumb-sep      { color: rgba(255,255,255,0.7); }
+    .breadcrumb-current  { color: #fff; font-weight: 700; }
+ 
+    .auth-wrapper {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 20px;
+    }
+ 
+    .auth-card {
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 40px 44px 44px;
+      width: 100%;
+      max-width: 420px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    }
+ 
+    .auth-card h2       { font-size: 1.6rem; font-weight: 800; color: #111; margin-bottom: 6px; }
+    .auth-subtitle      { font-size: 0.9rem; color: #777; margin-bottom: 24px; }
+ 
+    .auth-divider {
+      width: 48px;
+      height: 3px;
+      background: #cc0000;
+      margin-bottom: 28px;
+      border-radius: 2px;
+    }
+ 
+    .input-group        { margin-bottom: 18px; }
+ 
+    .input-group label  {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #444;
+      margin-bottom: 7px;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+ 
+    .input-wrap         { position: relative; }
+ 
+    .input-wrap i {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+ 
+    .input-wrap input {
+      width: 100%;
+      padding: 12px 14px 12px 38px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-size: 0.95rem;
+      font-family: Arial, sans-serif;
+      color: #111;
+      background: #fafafa;
+      outline: none;
+      transition: border-color 0.2s, background 0.2s;
+    }
+ 
+    .input-wrap input:focus { border-color: #cc0000; background: #fff; }
+ 
+    .submit-btn {
+      width: 100%;
+      padding: 14px;
+      background: #cc0000;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: background 0.2s;
+    }
+ 
+    .submit-btn:hover { background: #aa0000; }
+ 
+    .auth-footer-link   { text-align: center; margin-top: 20px; font-size: 0.88rem; color: #777; }
+    .auth-footer-link a { color: #cc0000; text-decoration: none; font-weight: 700; }
+    .auth-footer-link a:hover { text-decoration: underline; }
+ 
+    .site-footer {
+      text-align: center;
+      padding: 20px;
+      background: #fff;
+      border-top: 1px solid #ddd;
+      font-size: 0.85rem;
+      color: #777;
+    }
+ 
+    .site-footer p { margin-bottom: 4px; }
+ 
+    @media (max-width: 768px) {
+      .site-header    { padding: 14px 20px; }
+      .logo-main      { font-size: 1.5rem; }
+      .logo-sub       { font-size: 0.78rem; padding-left: 20px; }
+      .hero-banner    { height: 150px; }
+      .hero-banner h1 { font-size: 1.5rem; }
+      .breadcrumb-bar { padding: 10px 20px; font-size: 0.85rem; }
+      .auth-card      { padding: 30px 24px 34px; }
+    }
+ 
+    @media (max-width: 480px) {
+      .site-header  { padding: 12px 16px; }
+      .logo-main    { font-size: 1.25rem; }
+      .auth-card    { padding: 24px 18px 28px; }
+      .auth-card h2 { font-size: 1.3rem; }
+    }
+  
+ 

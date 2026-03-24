@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Home page | Order Online Fast Food</title>
+<link rel="stylesheet" href="./Styles/style.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+ 
+    <div class="hero-banner">
+<header class="site-header">
+<div class="logo">
+<span class="logo-main">Step</span>
+<span class="logo-sub">Ordering</span>
+</div>
+<nav class="nav-links">
+<a href="#" class="nav-home">Home</a>
+<a href="./Templates/cart.html" class="nav-cart">
+            Cart <i class="fa-solid fa-motorcycle"></i>
+</a>
+<button id="logout" class="nav-logout">
+<i class="fa-solid fa-right-from-bracket"></i> Logout
+</button>
+</nav>
+</header>
+<div class="hero-text">
+<p>Fast And Efficient, Online Ordering You Must Try.</p>
+</div>
+</div>
+ 
+    <section class="categories-section">
+<h2 class="categories-title">Categories</h2>
+<div id="btns">
+<button id="all" class="active">All</button>
+</div>
+<div class="categories-divider"></div>
+</section>
+ 
+    <div class="layout">
+ 
+      <button class="filter-toggle" id="filterToggle">
+<i class="fa-solid fa-filter"></i> Filters
+</button>
+ 
+      <aside class="filter-panel" id="filterPanel">
+<div class="filter-header">
+          Filter
+<span class="filter-icon"><i class="fa-solid fa-filter"></i></span>
+</div>
+ 
+        <div class="spicy-slider-wrap">
+<span class="spiciness-label" id="label">Spiciness: Not Chosen</span>
+<input type="range" id="spicy" name="spicy" value="0" min="0" max="4" />
+</div>
+ 
+        <div class="checkbox-row">
+<input type="checkbox" id="nuts" name="nuts" value="nuts" />
+<label for="nuts">No Nuts</label>
+</div>
+ 
+        <div class="checkbox-row">
+<input type="checkbox" id="vegan" name="vegan" value="vegan" />
+<label for="vegan">Vegetarian Only</label>
+</div>
+ 
+        <div class="filter-btns-row">
+<button class="btn-reset" id="resetBtn">RESET</button>
+<button class="btn-apply" id="applyBtn">APPLY</button>
+</div>
+</aside>
+ 
+      <main id="main"></main>
+ 
+    </div>
+ 
+    <footer class="site-footer">
+<p>&copy; 2026 My Restaurant. All rights reserved.</p>
+<p>Made with ❤️ in Tbilisi</p>
+</footer>
+ 
+    <script src="./Scripts/app.js"></script>
+</body>
+</html>

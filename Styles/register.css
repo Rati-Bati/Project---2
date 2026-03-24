@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('../images/inner_banner.jpg') center/cover no-repeat;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* FORM CARD */
+#registration {
+  background: #fff;
+  padding: 40px 35px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 350px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+}
+
+/* TITLE (optional if you add one later) */
+#registration::before {
+  content: "Create Account";
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #111;
+}
+
+/* INPUTS */
+#registration input {
+  margin-bottom: 15px;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: 0.2s;
+}
+
+#registration input:focus {
+  border-color: #cc0000;
+  background: #fff;
+}
+
+/* BUTTON */
+#registration button {
+  padding: 12px;
+  background: #cc0000;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 5px;
+  transition: 0.2s;
+}
+
+#registration button:hover {
+  background: #a80000;
+}
+
+/* LINK */
+#registration a {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 0.9rem;
+  text-decoration: none;
+  color: #cc0000;
+  font-weight: 600;
+}
+
+#registration a:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 400px) {
+  #registration {
+    padding: 30px 20px;
+  }
+}

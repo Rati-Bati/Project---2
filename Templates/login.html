@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+
+  <link rel="stylesheet" href="../styles/login.css">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <a href="#" class="logo">
+      <span class="logo-main">Step</span>
+      <span class="logo-sub">Ordering</span>
+    </a>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero-banner">
+    <h1>Login To Your Account</h1>
+  </section>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb-bar">
+    <a href="#">Home</a>
+    <span class="breadcrumb-sep">/</span>
+    <span class="breadcrumb-current">Login</span>
+  </div>
+
+  <!-- LOGIN FORM -->
+  <div class="auth-wrapper">
+    <div class="auth-card">
+
+      <h2>Sign In</h2>
+      <p class="auth-subtitle">Enter your credentials to continue</p>
+      <div class="auth-divider"></div>
+
+      <form id="registration">
+
+        <!-- USERNAME -->
+        <div class="input-group">
+          <label>Username</label>
+          <div class="input-wrap">
+            <i class="fa fa-user"></i>
+            <input type="text" placeholder="Enter username" id="phone" required>
+          </div>
+        </div>
+
+        <!-- PASSWORD -->
+        <div class="input-group">
+          <label>Password</label>
+          <div class="input-wrap">
+            <i class="fa fa-lock"></i>
+            <input type="password" placeholder="Enter password" id="password" required>
+          </div>
+        </div>
+
+        <!-- BUTTON -->
+        <button type="submit" class="submit-btn">Log In</button>
+
+      </form>
+
+      <div class="auth-footer-link">
+        Don't have an account?
+        <a href="./register.html">Register</a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>© 2026 Step Ordering</p>
+    <p>All rights reserved</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="../Scripts/login.js"></script>
+
+</body>
+</html>
